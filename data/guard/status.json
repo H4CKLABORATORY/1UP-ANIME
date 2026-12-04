@@ -1,21 +1,20 @@
 {
   "schemaVersion": 1,
   "engine": "ONEUP SELF HEALING ENGINE",
-  "updatedAt": "2026-12-04T02:03:11.699Z",
+  "updatedAt": "2026-12-04T14:01:37.794Z",
   "site": "https://h4cklaboratory.github.io/1UP-ANIME/",
   "mode": "local_y_publico",
   "verdict": "atencion",
   "totalChecks": 52,
   "critical": 0,
-  "warnings": 4,
+  "warnings": 3,
   "persistentAlerts": [
     "catalog:freshness",
     "airing:freshness",
-    "engine:freshness",
     "site:community"
   ],
   "requiresManualAction": true,
-  "lastKnownGoodCommit": "3f6f06522e63e0235fe66019c90bc9520986116d",
+  "lastKnownGoodCommit": "d34a45b580783d141a0a084e786e6507501be1ef",
   "checks": [
     {
       "id": "file:index.html",
@@ -192,7 +191,7 @@
       "id": "catalog:freshness",
       "level": "warning",
       "message": "El catálogo lleva más de 72 horas sin actualizarse",
-      "ageHours": 496.8
+      "ageHours": 508.8
     },
     {
       "id": "airing:entries",
@@ -209,7 +208,7 @@
       "id": "airing:freshness",
       "level": "warning",
       "message": "Calendario desactualizado (más de 36h)",
-      "ageHours": 480.6
+      "ageHours": 492.6
     },
     {
       "id": "spanish:pack",
@@ -252,9 +251,9 @@
     },
     {
       "id": "engine:freshness",
-      "level": "warning",
-      "message": "DexterAnimeSync supera 18 horas sin actualizar",
-      "ageHours": 25.2,
+      "level": "ok",
+      "message": "Sincronización reciente",
+      "ageHours": 10.6,
       "status": "correcta"
     },
     {
