@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "items": [
     {
+      "providerId": "licensed_library",
+      "at": "2026-12-19T18:40:35.296Z",
+      "result": "success",
+      "observed": 0,
+      "created": 0,
+      "playback": 0,
+      "detail": "sin_contenido_autorizado"
+    },
+    {
       "providerId": "anilist_schedule",
       "at": "2026-12-19T14:27:15.976Z",
       "result": "success",
@@ -531,15 +540,6 @@
       "created": 0,
       "playback": 0,
       "detail": "conectada"
-    },
-    {
-      "providerId": "anilist_schedule",
-      "at": "2026-12-11T22:14:53.277Z",
-      "result": "success",
-      "observed": 202,
-      "created": 0,
-      "playback": 0,
-      "detail": "desactualizada"
     }
   ]
 }
