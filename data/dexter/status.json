@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "engine": "DexterAnimeSync",
-  "updatedAt": "2026-12-20T02:07:17.668Z",
+  "updatedAt": "2026-12-20T08:35:13.706Z",
   "job": {
-    "id": "sync-e93d26f570b3f641",
-    "startedAt": "2026-12-20T02:07:17.668Z",
-    "completedAt": "2026-12-20T02:07:17.668Z",
+    "id": "sync-7efc02ccf4f765b6",
+    "startedAt": "2026-12-20T08:35:13.706Z",
+    "completedAt": "2026-12-20T08:35:13.706Z",
     "mode": "programada",
     "status": "correcta",
     "counters": {
       "animes": 0,
-      "episodesDetected": 0,
+      "episodesDetected": 202,
       "episodesNew": 0,
       "playbackSources": 0,
       "errors": 0
@@ -25,9 +25,9 @@
       "sourceType": "metadata",
       "intervalHours": 6,
       "lastRunAt": "2026-12-19T23:16:39.833Z",
-      "runAt": null,
-      "state": "en_espera",
-      "observed": 0,
+      "runAt": "2026-12-20T08:35:13.706Z",
+      "state": "desactualizada",
+      "observed": 202,
       "created": 0,
       "playback": 0,
       "error": null
@@ -40,12 +40,13 @@
       "sourceType": "playback",
       "intervalHours": 3,
       "lastRunAt": "2026-12-19T23:16:39.833Z",
-      "runAt": null,
-      "state": "en_espera",
+      "runAt": "2026-12-20T08:35:13.706Z",
+      "state": "sin_contenido_autorizado",
       "observed": 0,
       "created": 0,
       "playback": 0,
-      "error": null
+      "error": null,
+      "rejected": 0
     },
     {
       "id": "jkanime_external",
@@ -55,9 +56,9 @@
       "sourceType": "external_links",
       "intervalHours": 12,
       "lastRunAt": "2026-12-19T14:27:15.976Z",
-      "runAt": null,
-      "state": "en_espera",
-      "observed": 0,
+      "runAt": "2026-12-20T08:35:13.706Z",
+      "state": "conectada",
+      "observed": 5,
       "created": 0,
       "playback": 0,
       "error": null
@@ -70,9 +71,9 @@
       "sourceType": "embed",
       "intervalHours": 6,
       "lastRunAt": "2026-12-19T23:16:39.833Z",
-      "runAt": null,
-      "state": "en_espera",
-      "observed": 0,
+      "runAt": "2026-12-20T08:35:13.706Z",
+      "state": "conectada",
+      "observed": 95,
       "created": 0,
       "playback": 0,
       "error": null
