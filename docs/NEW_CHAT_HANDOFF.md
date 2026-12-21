@@ -18,18 +18,18 @@
 - Formatos 9:16 móvil y 16:9 escritorio; el audio de inicio puede ser bloqueado por Safari sin gesto del visitante.
 
 ## Estado detectado ahora
-- Último commit de aplicación encontrado: 671de8ee3d2f73e8b9823b3406b678bfdd617cf4
+- Último commit de aplicación encontrado: 727d8d350d09f6116d41170a6ef508cd18ecc5fe
 - Descubrimiento Anime1v configurado en frontend: sí, verificar la respuesta real en Render
 - Código runtime de metadatos Anime1v en repositorio: sí
 - Entradas de obras multimedia en data/licensed-media.json: 0
 - Capas de personajes declaradas en Cinematic V3: 0
 
 ## Últimos commits relevantes
+- 727d8d350 — Sync authorized anime episode metadata and source statuses
+- 2de20cd84 — ONEUP health snapshot (no application changes)
 - 671de8ee3 — Sync authorized anime episode metadata and source statuses
 - 61637afaa — ONEUP health snapshot (no application changes)
 - 8d5ce9b4c — Sync authorized anime episode metadata and source statuses
-- da65e3bf3 — Update educational anime metadata from Wikipedia
-- a5ead6ce3 — ONEUP health snapshot (no application changes)
 
 ## PR abiertos (consultar cambios antes de desarrollar)
 - [#88](https://github.com/H4CKLABORATORY/1UP-ANIME/pull/88) fix: publish mirrored catalog and airing snapshots safely
