@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "checks": [
     {
+      "at": "2026-12-25T01:25:30.769Z",
+      "verdict": "atencion",
+      "issues": [
+        {
+          "id": "catalog:freshness",
+          "level": "warning"
+        },
+        {
+          "id": "airing:freshness",
+          "level": "warning"
+        },
+        {
+          "id": "site:community",
+          "level": "warning"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T19:33:53.883Z",
       "verdict": "atencion",
       "issues": [
@@ -1279,24 +1297,6 @@
     },
     {
       "at": "2026-11-22T17:13:18.336Z",
-      "verdict": "atencion",
-      "issues": [
-        {
-          "id": "catalog:freshness",
-          "level": "warning"
-        },
-        {
-          "id": "airing:freshness",
-          "level": "warning"
-        },
-        {
-          "id": "site:community",
-          "level": "warning"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-22T08:05:31.427Z",
       "verdict": "atencion",
       "issues": [
         {
