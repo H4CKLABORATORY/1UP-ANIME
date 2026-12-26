@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:46:09+00:00",
+  "updated": "2026-12-26T15:50:00+00:00",
   "status": "ok",
   "source": {
     "name": "Wikipedia: 2026 in anime",
@@ -2631,9 +2631,9 @@
       "title": "Firefly Wedding",
       "format": "TV",
       "year": 2026,
-      "release": "October 9 –",
+      "release": "October 9 – December 25",
       "studio": "David Production",
-      "episodes": null,
+      "episodes": 12,
       "sourceUrl": "https://en.wikipedia.org/wiki/Firefly_Wedding"
     },
     {
@@ -2667,9 +2667,9 @@
       "title": "The Vermilion Mask (part 1)",
       "format": "TV",
       "year": 2026,
-      "release": "October 10 –",
+      "release": "October 10 – December 26",
       "studio": "100studio",
-      "episodes": null,
+      "episodes": 12,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Vermilion_Mask"
     },
     {
