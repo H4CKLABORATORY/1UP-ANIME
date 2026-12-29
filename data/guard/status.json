@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "engine": "ONEUP SELF HEALING ENGINE",
-  "updatedAt": "2026-12-29T13:39:47.114Z",
+  "updatedAt": "2026-12-29T22:44:18.238Z",
   "site": "https://h4cklaboratory.github.io/1UP-ANIME/",
   "mode": "local_y_publico",
   "verdict": "atencion",
@@ -14,7 +14,7 @@
     "site:community"
   ],
   "requiresManualAction": true,
-  "lastKnownGoodCommit": "cf57053fc52419995147e3f0ba400e108f70f70b",
+  "lastKnownGoodCommit": "84bf4fa9764f9f9f8fcb244f07ed7971dad330fe",
   "checks": [
     {
       "id": "file:index.html",
@@ -191,7 +191,7 @@
       "id": "catalog:freshness",
       "level": "warning",
       "message": "El catálogo lleva más de 72 horas sin actualizarse",
-      "ageHours": 1108.4
+      "ageHours": 1117.5
     },
     {
       "id": "airing:entries",
@@ -208,7 +208,7 @@
       "id": "airing:freshness",
       "level": "warning",
       "message": "Calendario desactualizado (más de 36h)",
-      "ageHours": 1092.3
+      "ageHours": 1101.3
     },
     {
       "id": "spanish:pack",
@@ -253,7 +253,7 @@
       "id": "engine:freshness",
       "level": "ok",
       "message": "Sincronización reciente",
-      "ageHours": 8.9,
+      "ageHours": 1.3,
       "status": "correcta"
     },
     {
